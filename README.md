@@ -1,2 +1,2 @@
-# Smartpath
-Smarth App RFID and Bluetooth Integration
+# SmartPath
+Smart App RFID and Bluetooth Integration
